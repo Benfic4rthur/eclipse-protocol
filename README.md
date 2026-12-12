@@ -1,13 +1,14 @@
 <h1 align="center">ECLIPSE PROTOCOL</h1>
 
 <p align="center">
-  Um jogo de terror orbital em primeira pessoa criado com a skill <a href="https://github.com/Benfic4rthur/easyRenderCreate"><strong>easyRenderCreate</strong></a>.<br>
+  Um jogo de terror orbital em primeira pessoa criado com a skill <a href="https://github.com/Benfic4rthur/easyRenderCreate"><strong>easyRenderCreate</strong></a>.<br><br>
+  <a href="https://benfic4rthur.github.io/eclipse-protocol/"><kbd>&nbsp; ▶ &nbsp; <strong>Jogar agora</strong> &nbsp;</kbd></a> &nbsp; · &nbsp;
   <a href="https://github.com/Benfic4rthur/easyRenderCreate/releases/latest/download/easyrendercreate.zip"><strong>Baixar a skill</strong></a> ·
   <a href="https://github.com/Benfic4rthur/easyRenderCreate#install">Como instalar</a> ·
-  <a href="#como-jogar">Jogar no PC</a>
+  <a href="#controles">Controles</a>
 </p>
 
-![A passarela da estação diante do buraco negro. O receptor de sinal está a 15 metros.](capa.png)
+![A passarela da estação diante do buraco negro e o receptor de sinal à direita.](capa.png)
 
 > Nove milhões de anos de silêncio. Alguém acabou de usar o seu código de chamada.
 
@@ -30,7 +31,11 @@ O autor do projeto indica **Astra 6.3** como modelo usado no desenvolvimento de 
 
 ## Como jogar
 
-O jogo inteiro está no [index.html](index.html), com gráficos em WebGPU e áudio integrado. Use um computador com teclado, mouse e um navegador com WebGPU e aceleração gráfica habilitados. A interface do jogo está em inglês.
+[Abra o jogo no navegador](https://benfic4rthur.github.io/eclipse-protocol/) e pressione **Enter** para começar ou continuar. Use um computador com teclado, mouse e um navegador com WebGPU e aceleração gráfica habilitados. A interface está em inglês. O progresso fica salvo no navegador, no endereço em que você jogou.
+
+### Para jogar localmente
+
+O jogo inteiro está no [index.html](index.html), com gráficos em WebGPU e áudio integrado.
 
 1. [Baixe o jogo em ZIP](https://github.com/Benfic4rthur/eclipse-protocol/archive/refs/heads/main.zip) e extraia a pasta.
 2. Na pasta que contém `index.html`, abra um terminal e inicie um servidor local com Python 3.
@@ -39,7 +44,7 @@ O jogo inteiro está no [index.html](index.html), com gráficos em WebGPU e áud
    python -m http.server 8000 --bind 127.0.0.1
    ```
 
-3. Abra [http://127.0.0.1:8000](http://127.0.0.1:8000) no Chrome ou Edge e pressione **Enter**. O progresso fica salvo no navegador. Use o mesmo endereço para continuar.
+3. Abra [http://127.0.0.1:8000](http://127.0.0.1:8000) no Chrome ou Edge e pressione **Enter**.
 
 ## Controles
 
@@ -49,7 +54,6 @@ O jogo inteiro está no [index.html](index.html), com gráficos em WebGPU e áud
 | W, A, S, D | Andar |
 | Shift, Ctrl, Espaço | Correr, agachar e pular |
 | E | Interagir ou confirmar no painel |
-| A e D ou ← e → | Ajustar os seletores dos painéis |
 | F e Q | Alternar a lanterna e fazer uma varredura |
 | Tab e M | Abrir o inventário e o mapa |
 | 1 a 6 | Usar um item do traje |
@@ -60,6 +64,17 @@ O jogo inteiro está no [index.html](index.html), com gráficos em WebGPU e áud
 | F3 | Abrir ou fechar o painel de desempenho |
 
 Em voo, **Espaço** e **Ctrl** controlam a altitude. Use **Q** e **E** para girar a nave e **E** junto ao anel azul para atracar.
+
+### Painéis da estação
+
+Pressione **Q** para sair de um painel e voltar à exploração.
+
+| Painel | Como operar |
+| --- | --- |
+| Receptor de sinal | Ajuste a banda com **W/S** e a fase com **A/D**. Pressione **E** para decodificar o sinal. |
+| Circuito elétrico | Selecione uma peça com **WASD** e gire com **Espaço**. Pressione **E** para energizar o circuito. |
+| Gravidade | Segure **W** para elevar a carga ou **S** para baixá-la. Pressione **E** para travá-la quando aparecer *CLAMP READY*. |
+| Anéis de ressonância | Pressione **E** quando o marcador entrar na faixa âmbar de cada anel. |
 
 ## Licenças de áudio
 

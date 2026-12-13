@@ -14,6 +14,14 @@
 
 Você está na passarela de observação. O primeiro sinal vem do receptor à direita, mas o resto da estação está sem energia. Siga a transmissão, recupere a energia e descubra o que se move no laboratório. O oxigênio acaba. E o que está lá dentro escuta seus passos.
 
+## Duas cidades, uma estação
+
+A escotilha dá para duas cidades presas a lados opostos do casco. Lá embaixo há luz em milhares de janelas. O registro da enfermaria diz que não sobrou ninguém.
+
+Sete capítulos levam da passarela às enfermarias, ao reator e à fuga orbital. Há quatro ameaças e três finais. O Rastejante acompanha seus passos pelo teto. O Eco imita seus movimentos. O Guardião rastreia luz e ruído. Se o Observador aparecer, desvie os olhos.
+
+Na ala oeste, procure o emissor de estase. Cada pulso dá alguns segundos para escapar. Em dúvida, abra o mapa com **M**. A marca âmbar mostra o próximo objetivo. O resgate no Refúgio 09 e o arquivo neural são opcionais e podem mudar o desfecho.
+
 ## Crie seu próprio jogo com a easyRenderCreate
 
 A [easyRenderCreate](https://github.com/Benfic4rthur/easyRenderCreate) transforma uma ideia em um prompt para um agente de programação. Depois de instalar a skill, abra uma conversa e experimente este ponto de partida inspirado em ECLIPSE PROTOCOL.
@@ -31,7 +39,7 @@ O autor do projeto indica **Astra 6.3** como modelo usado no desenvolvimento de 
 
 ## Como jogar
 
-[Abra o jogo no navegador](https://benfic4rthur.github.io/eclipse-protocol/) e pressione **Enter** para começar ou continuar. Use um computador com teclado, mouse e um navegador com WebGPU e aceleração gráfica habilitados. A interface está em inglês. O progresso fica salvo no navegador, no endereço em que você jogou.
+[Abra o jogo no navegador](https://benfic4rthur.github.io/eclipse-protocol/) e pressione **Enter** para começar ou continuar. Use um computador com teclado, mouse e um navegador com WebGPU e aceleração gráfica habilitados. Escolha **Português**, **English** ou **Español** no menu inicial ou na última linha de **Configurações**. As setas laterais ajustam os valores. O navegador guarda o idioma escolhido. O progresso fica salvo no navegador, no endereço em que você jogou.
 
 ### Para jogar localmente
 
@@ -57,11 +65,17 @@ O jogo inteiro está no [index.html](index.html), com gráficos em WebGPU e áud
 | F e Q | Alternar a lanterna e fazer uma varredura |
 | Tab e M | Abrir o inventário e o mapa |
 | 1 a 6 | Usar um item do traje |
-| Clique esquerdo | Interagir ou repetir o uso do item |
+| 7 e G | Equipar o emissor coletado e ativar estase |
+| ← e → no título | Trocar o idioma |
+| V no título | Iniciar a música de menu |
+| O no menu | Ajustar gráficos, câmera, música e efeitos |
+| Clique esquerdo | Ativar a estase com o emissor equipado ou interagir com o item atual |
 | Clique direito | Lançar uma isca sonora |
 | L | Alternar a captura do mouse |
 | Esc | Pausar e liberar o ponteiro |
 | F3 | Abrir ou fechar o painel de desempenho |
+
+O corrimão protege você ao andar. Pular por cima dele causa queda fatal e retorno ao último checkpoint.
 
 Em voo, **Espaço** e **Ctrl** controlam a altitude. Use **Q** e **E** para girar a nave e **E** junto ao anel azul para atracar.
 
@@ -73,8 +87,19 @@ Pressione **Q** para sair de um painel e voltar à exploração.
 | --- | --- |
 | Receptor de sinal | Ajuste a banda com **W/S** e a fase com **A/D**. Pressione **E** para decodificar o sinal. |
 | Circuito elétrico | Selecione uma peça com **WASD** e gire com **Espaço**. Pressione **E** para energizar o circuito. |
-| Gravidade | Segure **W** para elevar a carga ou **S** para baixá-la. Pressione **E** para travá-la quando aparecer *CLAMP READY*. |
+| Gravidade | Segure **W** para elevar a carga ou **S** para baixá-la. Pressione **E** para travá-la quando aparecer *PODE TRAVAR*. |
+| Arquivo de voz | Leia os pulsos da esquerda para a direita e selecione as respectivas linhas com **1–4**. |
+| Cápsula lacrada | Digite o código da ficha salva no inventário e confirme com **E**. |
+| Quarentena | Apague a grade com **WASD** e **Espaço**. Cada toque inverte as células vizinhas. |
+| Bobinas | Use **A/D** para escolher a válvula e **W/S** para equilibrar as pressões. |
+| Motor de maré | Pressione **E** quando cada massa entrar na faixa âmbar. Comece pela branca. |
 | Anéis de ressonância | Pressione **E** quando o marcador entrar na faixa âmbar de cada anel. |
+
+Use **H** para pedir uma dica na quarentena ou nas bobinas e **R** para reiniciar a etapa atual desses painéis.
+
+### Imagem e som
+
+A versão contém shaders WGSL, névoa volumétrica, reflexos por traçado de raios em espaço de tela e resolução dinâmica. Experimente os quatro perfis gráficos nas configurações. O tema de abertura, *Nine Million Years*, volta em fragmentos durante a exploração. A trilha é gerada no navegador e muda conforme o setor, as ameaças e suas escolhas no final. O contador de quadros e o gráfico em milissegundos funcionam no GitHub Pages. As leituras físicas de uso e temperatura dependem do monitor da versão de desenvolvimento.
 
 ## Licenças de áudio
 
